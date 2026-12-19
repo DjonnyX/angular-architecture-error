@@ -1,0 +1,47 @@
+<div>
+  <p>Test 1 - <span style="color: #0e9c0e">correct</span></p>
+  <component2></component2>
+  <component2>
+    <component2>
+      <component1></component1>
+    </component2>
+    <component1>
+      <component1>
+        <component2>
+          <component1></component1>
+        </component2>
+        <component2>
+          <component1></component1>
+          <component1></component1>
+          <component1></component1>
+          <component2></component2>
+        </component2>
+      </component1>
+    </component1>
+  </component2>
+</div>
+
+<br>
+<br>
+
+<div>
+  <p>Test 2 - <span style="color: #ff0000">incorrect</span></p>
+  <p>"component3 - компонент, который рендерит template, который пробрасывается через свойство renderer </p>
+  <component3 [renderer]="itemRenderer">
+  </component3>
+</div>
+
+<ng-template #itemRenderer>
+  <component2 [incorrect]="true">
+    <component1></component1>
+  </component2>
+</ng-template>
+
+<br>
+<br>
+
+<div>
+  <p>Test 3 - <span style="color: #0e9c0e">correct</span></p>
+  <p>"component4 - компонент, который рендерит template, но сам template описан внутки компонента.</p>
+  <component4></component4>
+</div>

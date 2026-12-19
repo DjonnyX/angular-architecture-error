@@ -1,0 +1,5 @@
+<p><span>component3 [<span [ngStyle]="{color: incorrect()? '#ff0000': 'inherit'}">pid: {{parentServiceId}}</span>, id: {{comp.service.id}}] </span>
+    <view-component #comp [format]="0">
+        <ng-container [ngTemplateOutlet]="renderer()" />
+    </view-component>
+</p>
