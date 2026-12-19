@@ -1,8 +1,13 @@
 # AngularArchitectureError
 
-<img width="821" height="925" alt="image" src="https://github.com/user-attachments/assets/336649db-eaba-4646-8e0b-19e4ae9af22d" />
+<img width="1766" height="903" alt="image" src="https://github.com/user-attachments/assets/de8766c1-5434-4bbc-b316-466f261c51dc" />
+
+<br>
 
 The example demonstrates an incorrect initialization of parent services within a hierarchical component tree—specifically, in a scenario where a child component is created via templating within the root component.
+
+<br>
+<br>
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.0.0.
 
